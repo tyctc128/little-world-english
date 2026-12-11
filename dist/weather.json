@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "Open-Meteo",
   "sourceUrl": "https://open-meteo.com/",
-  "updatedAt": "2026-12-10T10:21:53.466Z",
+  "updatedAt": "2026-12-11T11:32:48.637Z",
   "cities": {
     "reykjavik": {
       "timezone": "Atlantic/Reykjavik",
@@ -10,34 +10,34 @@
       "longitude": -21.94,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 55,
-          "temperature": 0.9,
-          "low": -0.4,
-          "high": 3.1,
-          "rainChance": 61,
-          "wind": 29.9,
-          "sky": "rainy"
-        },
-        {
           "date": "2026-12-11",
-          "code": 51,
+          "code": 3,
           "temperature": 3.9,
-          "low": 3.1,
-          "high": 4.7,
-          "rainChance": 28,
-          "wind": 19.4,
-          "sky": "rainy"
+          "low": 3.3,
+          "high": 4.8,
+          "rainChance": 37,
+          "wind": 20.9,
+          "sky": "cloudy"
         },
         {
           "date": "2026-12-12",
-          "code": 51,
-          "temperature": 3,
-          "low": 0.8,
-          "high": 4.5,
-          "rainChance": 44,
-          "wind": 8.3,
+          "code": 61,
+          "temperature": 4.1,
+          "low": 3.4,
+          "high": 4.8,
+          "rainChance": 79,
+          "wind": 15.1,
           "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 73,
+          "temperature": 2.8,
+          "low": 1.2,
+          "high": 4.3,
+          "rainChance": 99,
+          "wind": 40,
+          "sky": "snowy"
         }
       ]
     },
@@ -47,34 +47,34 @@
       "longitude": -0.13,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 55,
-          "temperature": 11.3,
-          "low": 8.7,
-          "high": 12.4,
-          "rainChance": 94,
-          "wind": 20.2,
-          "sky": "rainy"
-        },
-        {
           "date": "2026-12-11",
-          "code": 53,
-          "temperature": 5.8,
-          "low": 2.7,
-          "high": 8.7,
-          "rainChance": 33,
-          "wind": 13.7,
+          "code": 51,
+          "temperature": 6,
+          "low": 3,
+          "high": 10.2,
+          "rainChance": 88,
+          "wind": 13.3,
           "sky": "rainy"
         },
         {
           "date": "2026-12-12",
-          "code": 3,
-          "temperature": 4.1,
-          "low": -0.6,
-          "high": 10.2,
-          "rainChance": 61,
+          "code": 61,
+          "temperature": 5.3,
+          "low": 1.6,
+          "high": 10.5,
+          "rainChance": 77,
+          "wind": 13.7,
+          "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 55,
+          "temperature": 8,
+          "low": 6.7,
+          "high": 10.8,
+          "rainChance": 84,
           "wind": 14.4,
-          "sky": "cloudy"
+          "sky": "rainy"
         }
       ]
     },
@@ -84,33 +84,33 @@
       "longitude": 2.35,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 80,
-          "temperature": 11.4,
-          "low": 10.4,
-          "high": 12.2,
-          "rainChance": 100,
-          "wind": 19.8,
-          "sky": "rainy"
-        },
-        {
           "date": "2026-12-11",
           "code": 80,
-          "temperature": 8.9,
-          "low": 4.5,
-          "high": 10.4,
-          "rainChance": 63,
-          "wind": 15.6,
+          "temperature": 8.6,
+          "low": 3.9,
+          "high": 10.5,
+          "rainChance": 85,
+          "wind": 13.6,
           "sky": "rainy"
         },
         {
           "date": "2026-12-12",
           "code": 61,
-          "temperature": 3.7,
-          "low": -0.2,
-          "high": 6.9,
-          "rainChance": 41,
-          "wind": 8.2,
+          "temperature": 4.2,
+          "low": 0.8,
+          "high": 9,
+          "rainChance": 35,
+          "wind": 8.5,
+          "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 80,
+          "temperature": 10,
+          "low": 8.3,
+          "high": 11.6,
+          "rainChance": 55,
+          "wind": 14.2,
           "sky": "rainy"
         }
       ]
@@ -121,33 +121,33 @@
       "longitude": -74.01,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 3,
-          "temperature": 6.2,
-          "low": 2.2,
-          "high": 10.6,
-          "rainChance": 4,
-          "wind": 10.3,
-          "sky": "cloudy"
-        },
-        {
           "date": "2026-12-11",
           "code": 3,
-          "temperature": 4.9,
-          "low": 1.8,
-          "high": 8.7,
-          "rainChance": 16,
-          "wind": 15.8,
+          "temperature": 6.9,
+          "low": 3.4,
+          "high": 10.3,
+          "rainChance": 11,
+          "wind": 16.7,
           "sky": "cloudy"
         },
         {
           "date": "2026-12-12",
           "code": 3,
-          "temperature": 6.3,
-          "low": 4.5,
+          "temperature": 4.3,
+          "low": 1.3,
           "high": 8.6,
+          "rainChance": 2,
+          "wind": 17,
+          "sky": "cloudy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 3,
+          "temperature": 8.2,
+          "low": 5.3,
+          "high": 11.6,
           "rainChance": 0,
-          "wind": 23.5,
+          "wind": 16.2,
           "sky": "cloudy"
         }
       ]
@@ -158,33 +158,33 @@
       "longitude": 116.41,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 73,
-          "temperature": -5,
-          "low": -6.6,
-          "high": -2,
-          "rainChance": 86,
-          "wind": 9.4,
-          "sky": "snowy"
-        },
-        {
           "date": "2026-12-11",
-          "code": 2,
-          "temperature": -7.4,
-          "low": -11.2,
-          "high": -3.8,
+          "code": 3,
+          "temperature": -6.8,
+          "low": -11,
+          "high": -3.5,
           "rainChance": 0,
-          "wind": 8.2,
+          "wind": 7.8,
           "sky": "cloudy"
         },
         {
           "date": "2026-12-12",
           "code": 3,
-          "temperature": -6.3,
-          "low": -10.1,
-          "high": -1.8,
+          "temperature": -6.1,
+          "low": -10,
+          "high": -1.7,
           "rainChance": 0,
-          "wind": 5.1,
+          "wind": 5.5,
+          "sky": "cloudy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 3,
+          "temperature": -4.5,
+          "low": -7.7,
+          "high": -0.6,
+          "rainChance": 0,
+          "wind": 9.4,
           "sky": "cloudy"
         }
       ]
@@ -195,33 +195,33 @@
       "longitude": 139.69,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 61,
-          "temperature": 7.4,
-          "low": 6.5,
-          "high": 8.3,
-          "rainChance": 100,
-          "wind": 9.1,
-          "sky": "rainy"
-        },
-        {
           "date": "2026-12-11",
-          "code": 63,
-          "temperature": 9.9,
-          "low": 6.9,
-          "high": 12.9,
-          "rainChance": 98,
-          "wind": 9.2,
+          "code": 51,
+          "temperature": 8.6,
+          "low": 5.3,
+          "high": 12.6,
+          "rainChance": 100,
+          "wind": 8.8,
           "sky": "rainy"
         },
         {
           "date": "2026-12-12",
-          "code": 2,
-          "temperature": 10.6,
-          "low": 8.6,
-          "high": 13.4,
-          "rainChance": 20,
-          "wind": 4.7,
+          "code": 51,
+          "temperature": 10.4,
+          "low": 6.7,
+          "high": 14.4,
+          "rainChance": 12,
+          "wind": 8,
+          "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 3,
+          "temperature": 7.7,
+          "low": 4.8,
+          "high": 10.4,
+          "rainChance": 66,
+          "wind": 5.2,
           "sky": "cloudy"
         }
       ]
@@ -232,33 +232,33 @@
       "longitude": 121.57,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 61,
-          "temperature": 19.7,
-          "low": 18.1,
-          "high": 20.8,
-          "rainChance": 100,
-          "wind": 12.1,
-          "sky": "rainy"
-        },
-        {
           "date": "2026-12-11",
-          "code": 80,
-          "temperature": 19.2,
+          "code": 53,
+          "temperature": 19.4,
           "low": 17.8,
-          "high": 21,
-          "rainChance": 71,
+          "high": 21.2,
+          "rainChance": 96,
           "wind": 17.1,
           "sky": "rainy"
         },
         {
           "date": "2026-12-12",
           "code": 51,
-          "temperature": 21.8,
-          "low": 19.8,
-          "high": 24.5,
-          "rainChance": 57,
-          "wind": 25.5,
+          "temperature": 21.4,
+          "low": 19.5,
+          "high": 23.7,
+          "rainChance": 29,
+          "wind": 25.1,
+          "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 51,
+          "temperature": 22.8,
+          "low": 18.9,
+          "high": 27.4,
+          "rainChance": 14,
+          "wind": 13.2,
           "sky": "rainy"
         }
       ]
@@ -269,33 +269,33 @@
       "longitude": 31.24,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 3,
-          "temperature": 13.8,
-          "low": 9,
-          "high": 19,
-          "rainChance": 0,
-          "wind": 6.8,
-          "sky": "cloudy"
-        },
-        {
           "date": "2026-12-11",
-          "code": 3,
-          "temperature": 13.9,
-          "low": 8.2,
-          "high": 20,
+          "code": 1,
+          "temperature": 14.2,
+          "low": 7.8,
+          "high": 20.5,
           "rainChance": 0,
-          "wind": 5.1,
-          "sky": "cloudy"
+          "wind": 5,
+          "sky": "sunny"
         },
         {
           "date": "2026-12-12",
+          "code": 2,
+          "temperature": 14.5,
+          "low": 9.5,
+          "high": 20.4,
+          "rainChance": 0,
+          "wind": 7.3,
+          "sky": "cloudy"
+        },
+        {
+          "date": "2026-12-13",
           "code": 3,
-          "temperature": 14,
-          "low": 9.6,
-          "high": 19.8,
+          "temperature": 13.7,
+          "low": 7.9,
+          "high": 20,
           "rainChance": 3,
-          "wind": 8.9,
+          "wind": 11.1,
           "sky": "cloudy"
         }
       ]
@@ -306,33 +306,33 @@
       "longitude": 55.27,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 0,
-          "temperature": 22.9,
-          "low": 21.8,
-          "high": 24.8,
-          "rainChance": 0,
-          "wind": 26.5,
-          "sky": "sunny"
-        },
-        {
           "date": "2026-12-11",
           "code": 0,
           "temperature": 22.4,
-          "low": 21.7,
-          "high": 23.1,
+          "low": 21.3,
+          "high": 23.3,
           "rainChance": 0,
-          "wind": 24.1,
+          "wind": 20.5,
           "sky": "sunny"
         },
         {
           "date": "2026-12-12",
           "code": 0,
-          "temperature": 23.7,
-          "low": 21.2,
-          "high": 25.2,
+          "temperature": 24,
+          "low": 23.1,
+          "high": 25.4,
           "rainChance": 0,
-          "wind": 12.6,
+          "wind": 13,
+          "sky": "sunny"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 0,
+          "temperature": 22.6,
+          "low": 19.1,
+          "high": 25.8,
+          "rainChance": 0,
+          "wind": 12.5,
           "sky": "sunny"
         }
       ]
@@ -343,33 +343,33 @@
       "longitude": 103.82,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 81,
-          "temperature": 27,
-          "low": 24.5,
-          "high": 32.6,
-          "rainChance": 100,
-          "wind": 9.1,
-          "sky": "rainy"
-        },
-        {
           "date": "2026-12-11",
-          "code": 81,
+          "code": 80,
           "temperature": 26.9,
-          "low": 24.5,
-          "high": 32.7,
+          "low": 23.7,
+          "high": 33.2,
           "rainChance": 100,
-          "wind": 6.6,
+          "wind": 9.9,
           "sky": "rainy"
         },
         {
           "date": "2026-12-12",
+          "code": 80,
+          "temperature": 26.7,
+          "low": 24.2,
+          "high": 31.6,
+          "rainChance": 99,
+          "wind": 8.1,
+          "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
           "code": 81,
-          "temperature": 26.4,
-          "low": 23.2,
-          "high": 32,
+          "temperature": 26.6,
+          "low": 23.7,
+          "high": 32.2,
           "rainChance": 98,
-          "wind": 6.8,
+          "wind": 5.3,
           "sky": "rainy"
         }
       ]
@@ -380,33 +380,33 @@
       "longitude": 36.82,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 55,
-          "temperature": 20.1,
-          "low": 16.5,
-          "high": 25.9,
-          "rainChance": 75,
-          "wind": 16.5,
-          "sky": "rainy"
-        },
-        {
           "date": "2026-12-11",
-          "code": 53,
-          "temperature": 19.9,
-          "low": 16.6,
-          "high": 25,
-          "rainChance": 76,
-          "wind": 18.2,
+          "code": 51,
+          "temperature": 20.2,
+          "low": 16.3,
+          "high": 26,
+          "rainChance": 46,
+          "wind": 17.7,
           "sky": "rainy"
         },
         {
           "date": "2026-12-12",
-          "code": 81,
-          "temperature": 19.3,
-          "low": 16.8,
-          "high": 23.2,
+          "code": 55,
+          "temperature": 19.4,
+          "low": 16.5,
+          "high": 23.4,
           "rainChance": 94,
-          "wind": 23.2,
+          "wind": 24.3,
+          "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 51,
+          "temperature": 19.9,
+          "low": 14.4,
+          "high": 25.5,
+          "rainChance": 20,
+          "wind": 17.7,
           "sky": "rainy"
         }
       ]
@@ -417,34 +417,34 @@
       "longitude": -43.17,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 80,
-          "temperature": 26.2,
-          "low": 22.5,
-          "high": 29.3,
-          "rainChance": 85,
-          "wind": 11.2,
-          "sky": "rainy"
-        },
-        {
           "date": "2026-12-11",
-          "code": 95,
-          "temperature": 27.5,
-          "low": 24.5,
-          "high": 32.5,
-          "rainChance": 68,
-          "wind": 11,
+          "code": 51,
+          "temperature": 27.9,
+          "low": 25.1,
+          "high": 32.9,
+          "rainChance": 100,
+          "wind": 13.4,
           "sky": "rainy"
         },
         {
           "date": "2026-12-12",
           "code": 51,
-          "temperature": 25.9,
-          "low": 24.1,
-          "high": 27.8,
-          "rainChance": 63,
-          "wind": 11,
+          "temperature": 25.8,
+          "low": 24,
+          "high": 27.9,
+          "rainChance": 37,
+          "wind": 13.5,
           "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 45,
+          "temperature": 25.9,
+          "low": 23.7,
+          "high": 28.7,
+          "rainChance": 31,
+          "wind": 13.4,
+          "sky": "cloudy"
         }
       ]
     },
@@ -454,33 +454,33 @@
       "longitude": 18.42,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 45,
-          "temperature": 26,
-          "low": 17.1,
-          "high": 36,
-          "rainChance": 2,
-          "wind": 14.4,
-          "sky": "cloudy"
-        },
-        {
           "date": "2026-12-11",
           "code": 51,
-          "temperature": 19.8,
-          "low": 16.9,
-          "high": 23.6,
-          "rainChance": 25,
-          "wind": 23.3,
+          "temperature": 19.9,
+          "low": 16.5,
+          "high": 23.3,
+          "rainChance": 37,
+          "wind": 23.1,
           "sky": "rainy"
         },
         {
           "date": "2026-12-12",
-          "code": 61,
-          "temperature": 19.1,
-          "low": 17.7,
-          "high": 21.9,
-          "rainChance": 79,
-          "wind": 16.5,
+          "code": 53,
+          "temperature": 19.5,
+          "low": 17.9,
+          "high": 21.4,
+          "rainChance": 88,
+          "wind": 19.6,
+          "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 53,
+          "temperature": 19.2,
+          "low": 16.7,
+          "high": 22.4,
+          "rainChance": 56,
+          "wind": 26.4,
           "sky": "rainy"
         }
       ]
@@ -491,34 +491,34 @@
       "longitude": 151.21,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 1,
-          "temperature": 21.5,
-          "low": 17,
-          "high": 26.4,
-          "rainChance": 0,
-          "wind": 18.8,
-          "sky": "sunny"
-        },
-        {
           "date": "2026-12-11",
           "code": 2,
-          "temperature": 22.7,
-          "low": 17.6,
-          "high": 26.7,
+          "temperature": 22.8,
+          "low": 17.8,
+          "high": 26.8,
           "rainChance": 0,
-          "wind": 21.2,
+          "wind": 18.8,
           "sky": "cloudy"
         },
         {
           "date": "2026-12-12",
           "code": 51,
-          "temperature": 23.7,
-          "low": 21.4,
-          "high": 27,
-          "rainChance": 29,
-          "wind": 21.4,
+          "temperature": 23.8,
+          "low": 21.3,
+          "high": 27.2,
+          "rainChance": 12,
+          "wind": 17.6,
           "sky": "rainy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 45,
+          "temperature": 26.3,
+          "low": 23.1,
+          "high": 30.8,
+          "rainChance": 2,
+          "wind": 17.7,
+          "sky": "cloudy"
         }
       ]
     },
@@ -528,34 +528,34 @@
       "longitude": -58.38,
       "days": [
         {
-          "date": "2026-12-10",
-          "code": 95,
-          "temperature": 22.7,
-          "low": 16.8,
-          "high": 28,
-          "rainChance": 97,
-          "wind": 34.6,
-          "sky": "rainy"
-        },
-        {
           "date": "2026-12-11",
           "code": 3,
-          "temperature": 22.8,
-          "low": 20.6,
-          "high": 25.3,
-          "rainChance": 10,
-          "wind": 13,
+          "temperature": 22.4,
+          "low": 20.2,
+          "high": 24.3,
+          "rainChance": 24,
+          "wind": 13.7,
           "sky": "cloudy"
         },
         {
           "date": "2026-12-12",
           "code": 3,
           "temperature": 24,
-          "low": 21.3,
-          "high": 27.9,
-          "rainChance": 8,
-          "wind": 19.9,
+          "low": 21.4,
+          "high": 27.6,
+          "rainChance": 12,
+          "wind": 19.4,
           "sky": "cloudy"
+        },
+        {
+          "date": "2026-12-13",
+          "code": 80,
+          "temperature": 23.8,
+          "low": 20.5,
+          "high": 27.3,
+          "rainChance": 51,
+          "wind": 21.6,
+          "sky": "rainy"
         }
       ]
     }
