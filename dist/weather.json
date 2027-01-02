@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "Open-Meteo",
   "sourceUrl": "https://open-meteo.com/",
-  "updatedAt": "2027-01-01T02:42:39.839Z",
+  "updatedAt": "2027-01-02T02:40:27.945Z",
   "cities": {
     "reykjavik": {
       "timezone": "Atlantic/Reykjavik",
@@ -10,34 +10,34 @@
       "longitude": -21.94,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 3,
-          "temperature": -3.6,
-          "low": -4.9,
-          "high": -2.1,
-          "rainChance": 0,
-          "wind": 24.5,
-          "sky": "cloudy"
-        },
-        {
           "date": "2027-01-02",
           "code": 3,
-          "temperature": -3.1,
-          "low": -5.6,
-          "high": -1,
-          "rainChance": 4,
-          "wind": 27,
-          "sky": "cloudy"
+          "temperature": -2.4,
+          "low": -4.9,
+          "high": -0.2,
+          "rainChance": 0,
+          "wind": 36.4,
+          "sky": "windy"
         },
         {
           "date": "2027-01-03",
-          "code": 45,
-          "temperature": -7.6,
-          "low": -12.6,
-          "high": -2.1,
-          "rainChance": 12,
-          "wind": 24.5,
-          "sky": "cloudy"
+          "code": 73,
+          "temperature": -2.2,
+          "low": -4.2,
+          "high": 0.7,
+          "rainChance": 33,
+          "wind": 30.6,
+          "sky": "snowy"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 85,
+          "temperature": 1.7,
+          "low": -0.1,
+          "high": 3,
+          "rainChance": 53,
+          "wind": 47.4,
+          "sky": "snowy"
         }
       ]
     },
@@ -47,34 +47,34 @@
       "longitude": -0.13,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 63,
-          "temperature": 3.8,
-          "low": 2.5,
-          "high": 4.7,
-          "rainChance": 100,
-          "wind": 22.3,
-          "sky": "rainy"
-        },
-        {
           "date": "2027-01-02",
           "code": 3,
-          "temperature": 3.8,
-          "low": 2.5,
-          "high": 5.7,
-          "rainChance": 0,
-          "wind": 13.3,
+          "temperature": 2.9,
+          "low": 1.1,
+          "high": 5.1,
+          "rainChance": 6,
+          "wind": 13,
           "sky": "cloudy"
         },
         {
           "date": "2027-01-03",
-          "code": 55,
-          "temperature": 1.7,
-          "low": -0.7,
-          "high": 4.6,
-          "rainChance": 37,
-          "wind": 11.9,
+          "code": 53,
+          "temperature": 1.4,
+          "low": -0.8,
+          "high": 3.8,
+          "rainChance": 65,
+          "wind": 17.6,
           "sky": "rainy"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 73,
+          "temperature": 3.2,
+          "low": 1.1,
+          "high": 4.9,
+          "rainChance": 13,
+          "wind": 14.4,
+          "sky": "snowy"
         }
       ]
     },
@@ -84,34 +84,34 @@
       "longitude": 2.35,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 80,
-          "temperature": 6.5,
-          "low": 4.4,
-          "high": 10.4,
-          "rainChance": 100,
-          "wind": 33.9,
-          "sky": "rainy"
-        },
-        {
           "date": "2027-01-02",
-          "code": 80,
-          "temperature": 4.5,
-          "low": 2.6,
-          "high": 7.5,
-          "rainChance": 8,
-          "wind": 12.5,
-          "sky": "rainy"
+          "code": 3,
+          "temperature": 4.4,
+          "low": 2.4,
+          "high": 7.2,
+          "rainChance": 43,
+          "wind": 13.7,
+          "sky": "cloudy"
         },
         {
           "date": "2027-01-03",
           "code": 3,
-          "temperature": 2.5,
-          "low": 0.5,
+          "temperature": 3,
+          "low": 1.1,
           "high": 6.1,
-          "rainChance": 23,
-          "wind": 7.9,
+          "rainChance": 15,
+          "wind": 12.6,
           "sky": "cloudy"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 77,
+          "temperature": 2.8,
+          "low": 0.3,
+          "high": 5.9,
+          "rainChance": 63,
+          "wind": 18.3,
+          "sky": "snowy"
         }
       ]
     },
@@ -121,34 +121,34 @@
       "longitude": -74.01,
       "days": [
         {
-          "date": "2026-12-31",
-          "code": 3,
-          "temperature": 2.5,
-          "low": -0.9,
-          "high": 8.4,
-          "rainChance": 0,
-          "wind": 13.8,
-          "sky": "cloudy"
-        },
-        {
           "date": "2027-01-01",
           "code": 3,
-          "temperature": 2,
-          "low": -0.5,
+          "temperature": 1.8,
+          "low": -1.3,
           "high": 6.7,
-          "rainChance": 2,
-          "wind": 7.6,
+          "rainChance": 1,
+          "wind": 8.7,
           "sky": "cloudy"
         },
         {
           "date": "2027-01-02",
-          "code": 51,
-          "temperature": 2.2,
-          "low": 0.9,
-          "high": 3.6,
-          "rainChance": 72,
-          "wind": 20,
-          "sky": "rainy"
+          "code": 3,
+          "temperature": 0.9,
+          "low": -0.9,
+          "high": 3.5,
+          "rainChance": 24,
+          "wind": 21.2,
+          "sky": "cloudy"
+        },
+        {
+          "date": "2027-01-03",
+          "code": 0,
+          "temperature": 0.2,
+          "low": -1.9,
+          "high": 2.8,
+          "rainChance": 1,
+          "wind": 22.3,
+          "sky": "sunny"
         }
       ]
     },
@@ -158,33 +158,33 @@
       "longitude": 116.41,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 1,
-          "temperature": -8,
-          "low": -13,
-          "high": -3.1,
-          "rainChance": 0,
-          "wind": 10,
-          "sky": "sunny"
-        },
-        {
           "date": "2027-01-02",
-          "code": 2,
-          "temperature": -3.5,
-          "low": -9.2,
-          "high": 2.4,
+          "code": 1,
+          "temperature": -2,
+          "low": -5.1,
+          "high": 3.1,
           "rainChance": 0,
           "wind": 9.4,
-          "sky": "cloudy"
+          "sky": "sunny"
         },
         {
           "date": "2027-01-03",
           "code": 1,
           "temperature": -1.3,
-          "low": -7.1,
-          "high": 4.7,
+          "low": -6.5,
+          "high": 4.6,
           "rainChance": 0,
-          "wind": 16,
+          "wind": 12.9,
+          "sky": "sunny"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 1,
+          "temperature": -2.2,
+          "low": -5.7,
+          "high": 0.9,
+          "rainChance": 0,
+          "wind": 15.2,
           "sky": "sunny"
         }
       ]
@@ -195,33 +195,33 @@
       "longitude": 139.69,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 51,
-          "temperature": 6.2,
-          "low": 1.4,
-          "high": 14.6,
-          "rainChance": 96,
-          "wind": 14.6,
-          "sky": "rainy"
-        },
-        {
           "date": "2027-01-02",
           "code": 0,
-          "temperature": 4.1,
-          "low": 0.2,
-          "high": 9.1,
+          "temperature": 4,
+          "low": -0.8,
+          "high": 9.3,
           "rainChance": 0,
-          "wind": 10.6,
+          "wind": 11.3,
           "sky": "sunny"
         },
         {
           "date": "2027-01-03",
           "code": 0,
-          "temperature": 4.2,
-          "low": 0.6,
+          "temperature": 3.7,
+          "low": 0.3,
+          "high": 7.6,
+          "rainChance": 0,
+          "wind": 5.9,
+          "sky": "sunny"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 0,
+          "temperature": 3.4,
+          "low": -1,
           "high": 8.1,
-          "rainChance": 2,
-          "wind": 6.2,
+          "rainChance": 0,
+          "wind": 4.8,
           "sky": "sunny"
         }
       ]
@@ -232,33 +232,33 @@
       "longitude": 121.57,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 53,
-          "temperature": 13,
-          "low": 11.3,
-          "high": 16.8,
-          "rainChance": 100,
-          "wind": 14.4,
-          "sky": "rainy"
-        },
-        {
           "date": "2027-01-02",
-          "code": 51,
+          "code": 53,
           "temperature": 12.3,
-          "low": 9.9,
-          "high": 14.4,
-          "rainChance": 76,
-          "wind": 9.4,
+          "low": 11,
+          "high": 14,
+          "rainChance": 100,
+          "wind": 10.1,
           "sky": "rainy"
         },
         {
           "date": "2027-01-03",
           "code": 3,
-          "temperature": 13.3,
-          "low": 9.7,
-          "high": 17.7,
-          "rainChance": 4,
-          "wind": 13.6,
+          "temperature": 12.9,
+          "low": 10.1,
+          "high": 16.4,
+          "rainChance": 0,
+          "wind": 12.4,
+          "sky": "cloudy"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 3,
+          "temperature": 15.6,
+          "low": 9.9,
+          "high": 20.8,
+          "rainChance": 22,
+          "wind": 19.3,
           "sky": "cloudy"
         }
       ]
@@ -269,34 +269,34 @@
       "longitude": 31.24,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 3,
-          "temperature": 13.5,
-          "low": 8.3,
-          "high": 19.3,
-          "rainChance": 0,
-          "wind": 12.5,
-          "sky": "cloudy"
-        },
-        {
           "date": "2027-01-02",
           "code": 3,
           "temperature": 14.5,
           "low": 9,
-          "high": 21.5,
+          "high": 21.2,
           "rainChance": 0,
-          "wind": 7.4,
+          "wind": 8.5,
           "sky": "cloudy"
         },
         {
           "date": "2027-01-03",
           "code": 45,
-          "temperature": 13.7,
-          "low": 8.2,
+          "temperature": 13.8,
+          "low": 8.7,
           "high": 20.5,
           "rainChance": 0,
-          "wind": 7.1,
+          "wind": 6.9,
           "sky": "cloudy"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 0,
+          "temperature": 13.5,
+          "low": 8.5,
+          "high": 19.4,
+          "rainChance": 0,
+          "wind": 11.3,
+          "sky": "sunny"
         }
       ]
     },
@@ -306,33 +306,33 @@
       "longitude": 55.27,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 0,
-          "temperature": 21.2,
-          "low": 20.4,
-          "high": 22.3,
-          "rainChance": 85,
-          "wind": 20.2,
-          "sky": "sunny"
-        },
-        {
           "date": "2027-01-02",
           "code": 0,
-          "temperature": 20.5,
-          "low": 19.8,
+          "temperature": 20.4,
+          "low": 19.6,
           "high": 21.1,
-          "rainChance": 28,
-          "wind": 25.4,
+          "rainChance": 13,
+          "wind": 25.8,
           "sky": "sunny"
         },
         {
           "date": "2027-01-03",
           "code": 0,
-          "temperature": 20.3,
-          "low": 16.4,
-          "high": 23.1,
+          "temperature": 19.8,
+          "low": 15.2,
+          "high": 23.4,
           "rainChance": 0,
-          "wind": 14.2,
+          "wind": 17.8,
+          "sky": "sunny"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 0,
+          "temperature": 20.7,
+          "low": 16.6,
+          "high": 25.1,
+          "rainChance": 5,
+          "wind": 16.6,
           "sky": "sunny"
         }
       ]
@@ -343,33 +343,33 @@
       "longitude": 103.82,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 81,
-          "temperature": 25.1,
-          "low": 24,
-          "high": 28.7,
-          "rainChance": 100,
-          "wind": 11.4,
-          "sky": "rainy"
-        },
-        {
           "date": "2027-01-02",
           "code": 81,
-          "temperature": 26.4,
-          "low": 23.9,
-          "high": 30.9,
-          "rainChance": 77,
-          "wind": 12.9,
+          "temperature": 25.8,
+          "low": 23.8,
+          "high": 30.1,
+          "rainChance": 91,
+          "wind": 13.9,
           "sky": "rainy"
         },
         {
           "date": "2027-01-03",
           "code": 80,
           "temperature": 26.8,
-          "low": 23.7,
+          "low": 23.6,
           "high": 31.6,
-          "rainChance": 59,
-          "wind": 13,
+          "rainChance": 73,
+          "wind": 12.7,
+          "sky": "rainy"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 80,
+          "temperature": 26,
+          "low": 23.3,
+          "high": 30.9,
+          "rainChance": 88,
+          "wind": 12.5,
           "sky": "rainy"
         }
       ]
@@ -380,33 +380,33 @@
       "longitude": 36.82,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 53,
-          "temperature": 22.2,
-          "low": 16.6,
-          "high": 28.8,
-          "rainChance": 91,
-          "wind": 17.4,
-          "sky": "rainy"
-        },
-        {
           "date": "2027-01-02",
-          "code": 51,
-          "temperature": 21.3,
-          "low": 17.7,
-          "high": 27,
-          "rainChance": 83,
-          "wind": 21.3,
+          "code": 53,
+          "temperature": 20.9,
+          "low": 17.4,
+          "high": 26.4,
+          "rainChance": 92,
+          "wind": 19.8,
           "sky": "rainy"
         },
         {
           "date": "2027-01-03",
-          "code": 55,
-          "temperature": 18.7,
-          "low": 16.3,
-          "high": 23.2,
+          "code": 80,
+          "temperature": 18.9,
+          "low": 16.9,
+          "high": 23,
           "rainChance": 100,
-          "wind": 25.4,
+          "wind": 26.6,
+          "sky": "rainy"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 51,
+          "temperature": 19.3,
+          "low": 15.7,
+          "high": 24.6,
+          "rainChance": 35,
+          "wind": 22.4,
           "sky": "rainy"
         }
       ]
@@ -417,34 +417,34 @@
       "longitude": -43.17,
       "days": [
         {
-          "date": "2026-12-31",
-          "code": 0,
-          "temperature": 31.5,
-          "low": 26.6,
-          "high": 37.9,
-          "rainChance": 0,
-          "wind": 13.2,
-          "sky": "sunny"
-        },
-        {
           "date": "2027-01-01",
-          "code": 3,
-          "temperature": 28.8,
-          "low": 26,
-          "high": 32.3,
-          "rainChance": 63,
-          "wind": 16.1,
-          "sky": "cloudy"
+          "code": 51,
+          "temperature": 29.1,
+          "low": 26.7,
+          "high": 32.6,
+          "rainChance": 84,
+          "wind": 14.6,
+          "sky": "rainy"
         },
         {
           "date": "2027-01-02",
           "code": 51,
           "temperature": 27.8,
-          "low": 25.9,
+          "low": 25.7,
           "high": 30.7,
-          "rainChance": 31,
-          "wind": 18.3,
+          "rainChance": 33,
+          "wind": 18.6,
           "sky": "rainy"
+        },
+        {
+          "date": "2027-01-03",
+          "code": 3,
+          "temperature": 27.6,
+          "low": 25.1,
+          "high": 31.3,
+          "rainChance": 14,
+          "wind": 22.5,
+          "sky": "cloudy"
         }
       ]
     },
@@ -454,33 +454,33 @@
       "longitude": 18.42,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 53,
-          "temperature": 19.2,
-          "low": 15.6,
-          "high": 23,
-          "rainChance": 16,
-          "wind": 29.1,
-          "sky": "rainy"
-        },
-        {
           "date": "2027-01-02",
           "code": 0,
-          "temperature": 21,
-          "low": 16.8,
-          "high": 28.3,
+          "temperature": 21.2,
+          "low": 17,
+          "high": 28.8,
           "rainChance": 0,
-          "wind": 33.4,
+          "wind": 32.5,
           "sky": "windy"
         },
         {
           "date": "2027-01-03",
           "code": 0,
-          "temperature": 21.5,
+          "temperature": 21.3,
           "low": 17.6,
-          "high": 28,
+          "high": 26.6,
           "rainChance": 0,
-          "wind": 33.4,
+          "wind": 33.3,
+          "sky": "windy"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 0,
+          "temperature": 21.6,
+          "low": 18,
+          "high": 26.1,
+          "rainChance": 0,
+          "wind": 30.5,
           "sky": "windy"
         }
       ]
@@ -491,34 +491,34 @@
       "longitude": 151.21,
       "days": [
         {
-          "date": "2027-01-01",
-          "code": 95,
-          "temperature": 18.6,
-          "low": 15.8,
-          "high": 20.8,
-          "rainChance": 100,
-          "wind": 25.8,
-          "sky": "rainy"
-        },
-        {
           "date": "2027-01-02",
-          "code": 51,
+          "code": 3,
           "temperature": 20.3,
           "low": 16.5,
-          "high": 23.2,
-          "rainChance": 31,
-          "wind": 19.3,
-          "sky": "rainy"
+          "high": 23.3,
+          "rainChance": 8,
+          "wind": 19.8,
+          "sky": "cloudy"
         },
         {
           "date": "2027-01-03",
           "code": 1,
           "temperature": 22.1,
-          "low": 17.7,
-          "high": 26.6,
-          "rainChance": 0,
-          "wind": 15.4,
+          "low": 17.2,
+          "high": 26.9,
+          "rainChance": 4,
+          "wind": 16.4,
           "sky": "sunny"
+        },
+        {
+          "date": "2027-01-04",
+          "code": 3,
+          "temperature": 22.8,
+          "low": 20.3,
+          "high": 25.4,
+          "rainChance": 27,
+          "wind": 17,
+          "sky": "cloudy"
         }
       ]
     },
@@ -528,34 +528,34 @@
       "longitude": -58.38,
       "days": [
         {
-          "date": "2026-12-31",
-          "code": 0,
-          "temperature": 20,
-          "low": 12.6,
-          "high": 25.6,
-          "rainChance": 0,
-          "wind": 15.3,
-          "sky": "sunny"
-        },
-        {
           "date": "2027-01-01",
           "code": 3,
-          "temperature": 23.4,
+          "temperature": 23.6,
           "low": 17.6,
-          "high": 28.5,
+          "high": 28.6,
           "rainChance": 0,
-          "wind": 20.6,
+          "wind": 20.9,
           "sky": "cloudy"
         },
         {
           "date": "2027-01-02",
           "code": 2,
-          "temperature": 23.9,
-          "low": 20.8,
-          "high": 27.3,
+          "temperature": 24.4,
+          "low": 20.9,
+          "high": 28.4,
           "rainChance": 0,
-          "wind": 20.2,
+          "wind": 21.8,
           "sky": "cloudy"
+        },
+        {
+          "date": "2027-01-03",
+          "code": 55,
+          "temperature": 24.9,
+          "low": 21.4,
+          "high": 29.1,
+          "rainChance": 18,
+          "wind": 21,
+          "sky": "rainy"
         }
       ]
     }
